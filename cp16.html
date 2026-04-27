@@ -1,0 +1,2701 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17&nbsp; The Self-Update Loop – Reflection_feedback_self_transformation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./cp17.html" rel="next">
+<link href="./p6.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p6.html">Part VI — The Becoming System</a></li><li class="breadcrumb-item"><a href="./cp16.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Self-Update Loop</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Reflection_feedback_self_transformation</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part I — Reflection as Practice</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What Is Reflection?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Experience as Evidence</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Journaling and Self-Record</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part II — Feedback and Review</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Feedback</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Review Systems</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Error, Failure, and Correction</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part III — Updating the Self System</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Updating Self-Understanding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Updating Identity and Belief</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Updating Goals and Methods</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part IV — Transition and Transformation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Life Transitions</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Self-Transformation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Becoming Through Time</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part V — Integration</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Integrating Self, Value, Direction, and Action</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Integrating Capability and Reality</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Integrating Inner and Outer Change</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part VI — The Becoming System</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp16.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Self-Update Loop</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Life Architecture Review</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Becoming as Lifelong Practice</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-need-for-a-self-update-loop" id="toc-the-need-for-a-self-update-loop" class="nav-link active" data-scroll-target="#the-need-for-a-self-update-loop"><span class="header-section-number">17.1</span> The Need for a Self-Update Loop</a></li>
+  <li><a href="#the-basic-loop" id="toc-the-basic-loop" class="nav-link" data-scroll-target="#the-basic-loop"><span class="header-section-number">17.2</span> The Basic Loop</a></li>
+  <li><a href="#stage-one-observe" id="toc-stage-one-observe" class="nav-link" data-scroll-target="#stage-one-observe"><span class="header-section-number">17.3</span> Stage One: Observe</a></li>
+  <li><a href="#observation-requires-specificity" id="toc-observation-requires-specificity" class="nav-link" data-scroll-target="#observation-requires-specificity"><span class="header-section-number">17.4</span> Observation Requires Specificity</a></li>
+  <li><a href="#stage-two-model" id="toc-stage-two-model" class="nav-link" data-scroll-target="#stage-two-model"><span class="header-section-number">17.5</span> Stage Two: Model</a></li>
+  <li><a href="#modeling-as-hypothesis" id="toc-modeling-as-hypothesis" class="nav-link" data-scroll-target="#modeling-as-hypothesis"><span class="header-section-number">17.6</span> Modeling as Hypothesis</a></li>
+  <li><a href="#the-layers-of-modeling" id="toc-the-layers-of-modeling" class="nav-link" data-scroll-target="#the-layers-of-modeling"><span class="header-section-number">17.7</span> The Layers of Modeling</a>
+  <ul class="collapse">
+  <li><a href="#behavior-layer" id="toc-behavior-layer" class="nav-link" data-scroll-target="#behavior-layer"><span class="header-section-number">17.7.1</span> Behavior Layer</a></li>
+  <li><a href="#emotion-layer" id="toc-emotion-layer" class="nav-link" data-scroll-target="#emotion-layer"><span class="header-section-number">17.7.2</span> Emotion Layer</a></li>
+  <li><a href="#body-layer" id="toc-body-layer" class="nav-link" data-scroll-target="#body-layer"><span class="header-section-number">17.7.3</span> Body Layer</a></li>
+  <li><a href="#method-layer" id="toc-method-layer" class="nav-link" data-scroll-target="#method-layer"><span class="header-section-number">17.7.4</span> Method Layer</a></li>
+  <li><a href="#capability-layer" id="toc-capability-layer" class="nav-link" data-scroll-target="#capability-layer"><span class="header-section-number">17.7.5</span> Capability Layer</a></li>
+  <li><a href="#belief-layer" id="toc-belief-layer" class="nav-link" data-scroll-target="#belief-layer"><span class="header-section-number">17.7.6</span> Belief Layer</a></li>
+  <li><a href="#identity-layer" id="toc-identity-layer" class="nav-link" data-scroll-target="#identity-layer"><span class="header-section-number">17.7.7</span> Identity Layer</a></li>
+  <li><a href="#environment-layer" id="toc-environment-layer" class="nav-link" data-scroll-target="#environment-layer"><span class="header-section-number">17.7.8</span> Environment Layer</a></li>
+  <li><a href="#value-layer" id="toc-value-layer" class="nav-link" data-scroll-target="#value-layer"><span class="header-section-number">17.7.9</span> Value Layer</a></li>
+  <li><a href="#reality-layer" id="toc-reality-layer" class="nav-link" data-scroll-target="#reality-layer"><span class="header-section-number">17.7.10</span> Reality Layer</a></li>
+  </ul></li>
+  <li><a href="#stage-three-act" id="toc-stage-three-act" class="nav-link" data-scroll-target="#stage-three-act"><span class="header-section-number">17.8</span> Stage Three: Act</a></li>
+  <li><a href="#action-as-experiment" id="toc-action-as-experiment" class="nav-link" data-scroll-target="#action-as-experiment"><span class="header-section-number">17.9</span> Action as Experiment</a></li>
+  <li><a href="#stage-four-receive-feedback" id="toc-stage-four-receive-feedback" class="nav-link" data-scroll-target="#stage-four-receive-feedback"><span class="header-section-number">17.10</span> Stage Four: Receive Feedback</a></li>
+  <li><a href="#feedback-must-be-weighted" id="toc-feedback-must-be-weighted" class="nav-link" data-scroll-target="#feedback-must-be-weighted"><span class="header-section-number">17.11</span> Feedback Must Be Weighted</a></li>
+  <li><a href="#stage-five-reflect" id="toc-stage-five-reflect" class="nav-link" data-scroll-target="#stage-five-reflect"><span class="header-section-number">17.12</span> Stage Five: Reflect</a></li>
+  <li><a href="#reflection-must-separate-signal-from-story" id="toc-reflection-must-separate-signal-from-story" class="nav-link" data-scroll-target="#reflection-must-separate-signal-from-story"><span class="header-section-number">17.13</span> Reflection Must Separate Signal From Story</a></li>
+  <li><a href="#stage-six-update" id="toc-stage-six-update" class="nav-link" data-scroll-target="#stage-six-update"><span class="header-section-number">17.14</span> Stage Six: Update</a></li>
+  <li><a href="#types-of-update" id="toc-types-of-update" class="nav-link" data-scroll-target="#types-of-update"><span class="header-section-number">17.15</span> Types of Update</a>
+  <ul class="collapse">
+  <li><a href="#model-update" id="toc-model-update" class="nav-link" data-scroll-target="#model-update"><span class="header-section-number">17.15.1</span> Model Update</a></li>
+  <li><a href="#belief-update" id="toc-belief-update" class="nav-link" data-scroll-target="#belief-update"><span class="header-section-number">17.15.2</span> Belief Update</a></li>
+  <li><a href="#identity-update" id="toc-identity-update" class="nav-link" data-scroll-target="#identity-update"><span class="header-section-number">17.15.3</span> Identity Update</a></li>
+  <li><a href="#goal-update" id="toc-goal-update" class="nav-link" data-scroll-target="#goal-update"><span class="header-section-number">17.15.4</span> Goal Update</a></li>
+  <li><a href="#method-update" id="toc-method-update" class="nav-link" data-scroll-target="#method-update"><span class="header-section-number">17.15.5</span> Method Update</a></li>
+  <li><a href="#environment-update" id="toc-environment-update" class="nav-link" data-scroll-target="#environment-update"><span class="header-section-number">17.15.6</span> Environment Update</a></li>
+  <li><a href="#capability-update" id="toc-capability-update" class="nav-link" data-scroll-target="#capability-update"><span class="header-section-number">17.15.7</span> Capability Update</a></li>
+  <li><a href="#relationship-update" id="toc-relationship-update" class="nav-link" data-scroll-target="#relationship-update"><span class="header-section-number">17.15.8</span> Relationship Update</a></li>
+  <li><a href="#body-update" id="toc-body-update" class="nav-link" data-scroll-target="#body-update"><span class="header-section-number">17.15.9</span> Body Update</a></li>
+  </ul></li>
+  <li><a href="#stage-seven-integrate" id="toc-stage-seven-integrate" class="nav-link" data-scroll-target="#stage-seven-integrate"><span class="header-section-number">17.16</span> Stage Seven: Integrate</a></li>
+  <li><a href="#stage-eight-become" id="toc-stage-eight-become" class="nav-link" data-scroll-target="#stage-eight-become"><span class="header-section-number">17.17</span> Stage Eight: Become</a></li>
+  <li><a href="#the-loop-in-a-simple-example" id="toc-the-loop-in-a-simple-example" class="nav-link" data-scroll-target="#the-loop-in-a-simple-example"><span class="header-section-number">17.18</span> The Loop in a Simple Example</a>
+  <ul class="collapse">
+  <li><a href="#observe" id="toc-observe" class="nav-link" data-scroll-target="#observe"><span class="header-section-number">17.18.1</span> Observe</a></li>
+  <li><a href="#model" id="toc-model" class="nav-link" data-scroll-target="#model"><span class="header-section-number">17.18.2</span> Model</a></li>
+  <li><a href="#act" id="toc-act" class="nav-link" data-scroll-target="#act"><span class="header-section-number">17.18.3</span> Act</a></li>
+  <li><a href="#receive-feedback" id="toc-receive-feedback" class="nav-link" data-scroll-target="#receive-feedback"><span class="header-section-number">17.18.4</span> Receive Feedback</a></li>
+  <li><a href="#reflect" id="toc-reflect" class="nav-link" data-scroll-target="#reflect"><span class="header-section-number">17.18.5</span> Reflect</a></li>
+  <li><a href="#update" id="toc-update" class="nav-link" data-scroll-target="#update"><span class="header-section-number">17.18.6</span> Update</a></li>
+  <li><a href="#integrate" id="toc-integrate" class="nav-link" data-scroll-target="#integrate"><span class="header-section-number">17.18.7</span> Integrate</a></li>
+  <li><a href="#become" id="toc-become" class="nav-link" data-scroll-target="#become"><span class="header-section-number">17.18.8</span> Become</a></li>
+  </ul></li>
+  <li><a href="#the-loop-in-failure" id="toc-the-loop-in-failure" class="nav-link" data-scroll-target="#the-loop-in-failure"><span class="header-section-number">17.19</span> The Loop in Failure</a>
+  <ul class="collapse">
+  <li><a href="#observe-1" id="toc-observe-1" class="nav-link" data-scroll-target="#observe-1"><span class="header-section-number">17.19.1</span> Observe</a></li>
+  <li><a href="#model-1" id="toc-model-1" class="nav-link" data-scroll-target="#model-1"><span class="header-section-number">17.19.2</span> Model</a></li>
+  <li><a href="#act-1" id="toc-act-1" class="nav-link" data-scroll-target="#act-1"><span class="header-section-number">17.19.3</span> Act</a></li>
+  <li><a href="#receive-feedback-1" id="toc-receive-feedback-1" class="nav-link" data-scroll-target="#receive-feedback-1"><span class="header-section-number">17.19.4</span> Receive Feedback</a></li>
+  <li><a href="#reflect-1" id="toc-reflect-1" class="nav-link" data-scroll-target="#reflect-1"><span class="header-section-number">17.19.5</span> Reflect</a></li>
+  <li><a href="#update-1" id="toc-update-1" class="nav-link" data-scroll-target="#update-1"><span class="header-section-number">17.19.6</span> Update</a></li>
+  <li><a href="#integrate-1" id="toc-integrate-1" class="nav-link" data-scroll-target="#integrate-1"><span class="header-section-number">17.19.7</span> Integrate</a></li>
+  <li><a href="#become-1" id="toc-become-1" class="nav-link" data-scroll-target="#become-1"><span class="header-section-number">17.19.8</span> Become</a></li>
+  </ul></li>
+  <li><a href="#the-loop-in-relationship" id="toc-the-loop-in-relationship" class="nav-link" data-scroll-target="#the-loop-in-relationship"><span class="header-section-number">17.20</span> The Loop in Relationship</a>
+  <ul class="collapse">
+  <li><a href="#observe-2" id="toc-observe-2" class="nav-link" data-scroll-target="#observe-2"><span class="header-section-number">17.20.1</span> Observe</a></li>
+  <li><a href="#model-2" id="toc-model-2" class="nav-link" data-scroll-target="#model-2"><span class="header-section-number">17.20.2</span> Model</a></li>
+  <li><a href="#act-2" id="toc-act-2" class="nav-link" data-scroll-target="#act-2"><span class="header-section-number">17.20.3</span> Act</a></li>
+  <li><a href="#receive-feedback-2" id="toc-receive-feedback-2" class="nav-link" data-scroll-target="#receive-feedback-2"><span class="header-section-number">17.20.4</span> Receive Feedback</a></li>
+  <li><a href="#reflect-2" id="toc-reflect-2" class="nav-link" data-scroll-target="#reflect-2"><span class="header-section-number">17.20.5</span> Reflect</a></li>
+  <li><a href="#update-2" id="toc-update-2" class="nav-link" data-scroll-target="#update-2"><span class="header-section-number">17.20.6</span> Update</a></li>
+  <li><a href="#integrate-2" id="toc-integrate-2" class="nav-link" data-scroll-target="#integrate-2"><span class="header-section-number">17.20.7</span> Integrate</a></li>
+  <li><a href="#become-2" id="toc-become-2" class="nav-link" data-scroll-target="#become-2"><span class="header-section-number">17.20.8</span> Become</a></li>
+  </ul></li>
+  <li><a href="#the-loop-in-career-transition" id="toc-the-loop-in-career-transition" class="nav-link" data-scroll-target="#the-loop-in-career-transition"><span class="header-section-number">17.21</span> The Loop in Career Transition</a>
+  <ul class="collapse">
+  <li><a href="#observe-3" id="toc-observe-3" class="nav-link" data-scroll-target="#observe-3"><span class="header-section-number">17.21.1</span> Observe</a></li>
+  <li><a href="#model-3" id="toc-model-3" class="nav-link" data-scroll-target="#model-3"><span class="header-section-number">17.21.2</span> Model</a></li>
+  <li><a href="#act-3" id="toc-act-3" class="nav-link" data-scroll-target="#act-3"><span class="header-section-number">17.21.3</span> Act</a></li>
+  <li><a href="#receive-feedback-3" id="toc-receive-feedback-3" class="nav-link" data-scroll-target="#receive-feedback-3"><span class="header-section-number">17.21.4</span> Receive Feedback</a></li>
+  <li><a href="#reflect-3" id="toc-reflect-3" class="nav-link" data-scroll-target="#reflect-3"><span class="header-section-number">17.21.5</span> Reflect</a></li>
+  <li><a href="#update-3" id="toc-update-3" class="nav-link" data-scroll-target="#update-3"><span class="header-section-number">17.21.6</span> Update</a></li>
+  <li><a href="#integrate-3" id="toc-integrate-3" class="nav-link" data-scroll-target="#integrate-3"><span class="header-section-number">17.21.7</span> Integrate</a></li>
+  <li><a href="#become-3" id="toc-become-3" class="nav-link" data-scroll-target="#become-3"><span class="header-section-number">17.21.8</span> Become</a></li>
+  </ul></li>
+  <li><a href="#the-loop-in-identity-change" id="toc-the-loop-in-identity-change" class="nav-link" data-scroll-target="#the-loop-in-identity-change"><span class="header-section-number">17.22</span> The Loop in Identity Change</a>
+  <ul class="collapse">
+  <li><a href="#observe-4" id="toc-observe-4" class="nav-link" data-scroll-target="#observe-4"><span class="header-section-number">17.22.1</span> Observe</a></li>
+  <li><a href="#model-4" id="toc-model-4" class="nav-link" data-scroll-target="#model-4"><span class="header-section-number">17.22.2</span> Model</a></li>
+  <li><a href="#act-4" id="toc-act-4" class="nav-link" data-scroll-target="#act-4"><span class="header-section-number">17.22.3</span> Act</a></li>
+  <li><a href="#receive-feedback-4" id="toc-receive-feedback-4" class="nav-link" data-scroll-target="#receive-feedback-4"><span class="header-section-number">17.22.4</span> Receive Feedback</a></li>
+  <li><a href="#reflect-4" id="toc-reflect-4" class="nav-link" data-scroll-target="#reflect-4"><span class="header-section-number">17.22.5</span> Reflect</a></li>
+  <li><a href="#update-4" id="toc-update-4" class="nav-link" data-scroll-target="#update-4"><span class="header-section-number">17.22.6</span> Update</a></li>
+  <li><a href="#integrate-4" id="toc-integrate-4" class="nav-link" data-scroll-target="#integrate-4"><span class="header-section-number">17.22.7</span> Integrate</a></li>
+  <li><a href="#become-4" id="toc-become-4" class="nav-link" data-scroll-target="#become-4"><span class="header-section-number">17.22.8</span> Become</a></li>
+  </ul></li>
+  <li><a href="#the-loop-must-be-written" id="toc-the-loop-must-be-written" class="nav-link" data-scroll-target="#the-loop-must-be-written"><span class="header-section-number">17.23</span> The Loop Must Be Written</a></li>
+  <li><a href="#the-loop-must-be-scaled" id="toc-the-loop-must-be-scaled" class="nav-link" data-scroll-target="#the-loop-must-be-scaled"><span class="header-section-number">17.24</span> The Loop Must Be Scaled</a>
+  <ul class="collapse">
+  <li><a href="#micro-loop" id="toc-micro-loop" class="nav-link" data-scroll-target="#micro-loop"><span class="header-section-number">17.24.1</span> Micro Loop</a></li>
+  <li><a href="#standard-loop" id="toc-standard-loop" class="nav-link" data-scroll-target="#standard-loop"><span class="header-section-number">17.24.2</span> Standard Loop</a></li>
+  <li><a href="#deep-loop" id="toc-deep-loop" class="nav-link" data-scroll-target="#deep-loop"><span class="header-section-number">17.24.3</span> Deep Loop</a></li>
+  </ul></li>
+  <li><a href="#the-loop-must-be-periodic" id="toc-the-loop-must-be-periodic" class="nav-link" data-scroll-target="#the-loop-must-be-periodic"><span class="header-section-number">17.25</span> The Loop Must Be Periodic</a></li>
+  <li><a href="#the-loop-must-include-the-body" id="toc-the-loop-must-include-the-body" class="nav-link" data-scroll-target="#the-loop-must-include-the-body"><span class="header-section-number">17.26</span> The Loop Must Include the Body</a></li>
+  <li><a href="#the-loop-must-include-environment" id="toc-the-loop-must-include-environment" class="nav-link" data-scroll-target="#the-loop-must-include-environment"><span class="header-section-number">17.27</span> The Loop Must Include Environment</a></li>
+  <li><a href="#the-loop-must-include-relationships" id="toc-the-loop-must-include-relationships" class="nav-link" data-scroll-target="#the-loop-must-include-relationships"><span class="header-section-number">17.28</span> The Loop Must Include Relationships</a></li>
+  <li><a href="#the-loop-must-include-reality" id="toc-the-loop-must-include-reality" class="nav-link" data-scroll-target="#the-loop-must-include-reality"><span class="header-section-number">17.29</span> The Loop Must Include Reality</a></li>
+  <li><a href="#common-failure-observation-without-action" id="toc-common-failure-observation-without-action" class="nav-link" data-scroll-target="#common-failure-observation-without-action"><span class="header-section-number">17.30</span> Common Failure: Observation Without Action</a></li>
+  <li><a href="#common-failure-action-without-reflection" id="toc-common-failure-action-without-reflection" class="nav-link" data-scroll-target="#common-failure-action-without-reflection"><span class="header-section-number">17.31</span> Common Failure: Action Without Reflection</a></li>
+  <li><a href="#common-failure-feedback-without-update" id="toc-common-failure-feedback-without-update" class="nav-link" data-scroll-target="#common-failure-feedback-without-update"><span class="header-section-number">17.32</span> Common Failure: Feedback Without Update</a></li>
+  <li><a href="#common-failure-update-without-integration" id="toc-common-failure-update-without-integration" class="nav-link" data-scroll-target="#common-failure-update-without-integration"><span class="header-section-number">17.33</span> Common Failure: Update Without Integration</a></li>
+  <li><a href="#common-failure-over-updating" id="toc-common-failure-over-updating" class="nav-link" data-scroll-target="#common-failure-over-updating"><span class="header-section-number">17.34</span> Common Failure: Over-Updating</a></li>
+  <li><a href="#common-failure-under-updating" id="toc-common-failure-under-updating" class="nav-link" data-scroll-target="#common-failure-under-updating"><span class="header-section-number">17.35</span> Common Failure: Under-Updating</a></li>
+  <li><a href="#the-self-update-loop-and-self-trust" id="toc-the-self-update-loop-and-self-trust" class="nav-link" data-scroll-target="#the-self-update-loop-and-self-trust"><span class="header-section-number">17.36</span> The Self-Update Loop and Self-Trust</a></li>
+  <li><a href="#the-self-update-loop-and-responsibility" id="toc-the-self-update-loop-and-responsibility" class="nav-link" data-scroll-target="#the-self-update-loop-and-responsibility"><span class="header-section-number">17.37</span> The Self-Update Loop and Responsibility</a></li>
+  <li><a href="#the-self-update-loop-and-compassion" id="toc-the-self-update-loop-and-compassion" class="nav-link" data-scroll-target="#the-self-update-loop-and-compassion"><span class="header-section-number">17.38</span> The Self-Update Loop and Compassion</a></li>
+  <li><a href="#the-self-update-loop-as-a-return-mechanism" id="toc-the-self-update-loop-as-a-return-mechanism" class="nav-link" data-scroll-target="#the-self-update-loop-as-a-return-mechanism"><span class="header-section-number">17.39</span> The Self-Update Loop as a Return Mechanism</a></li>
+  <li><a href="#the-self-update-loop-as-lifelong-practice" id="toc-the-self-update-loop-as-lifelong-practice" class="nav-link" data-scroll-target="#the-self-update-loop-as-lifelong-practice"><span class="header-section-number">17.40</span> The Self-Update Loop as Lifelong Practice</a></li>
+  <li><a href="#the-minimal-self-update-practice" id="toc-the-minimal-self-update-practice" class="nav-link" data-scroll-target="#the-minimal-self-update-practice"><span class="header-section-number">17.41</span> The Minimal Self-Update Practice</a></li>
+  <li><a href="#the-self-update-loop-and-becoming" id="toc-the-self-update-loop-and-becoming" class="nav-link" data-scroll-target="#the-self-update-loop-and-becoming"><span class="header-section-number">17.42</span> The Self-Update Loop and Becoming</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">17.43</span> Chapter Summary</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p6.html">Part VI — The Becoming System</a></li><li class="breadcrumb-item"><a href="./cp16.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Self-Update Loop</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Self-Update Loop</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>The self must have a way to update.</p>
+<p>Without an update loop, life becomes accumulation without learning.</p>
+<p>A person experiences events, makes decisions, receives feedback, repeats patterns, suffers failures, achieves successes, enters transitions, changes environments, and ages through time. But none of this guarantees transformation. Experience can pass through the self without becoming wisdom. Feedback can arrive without being received. Failure can become shame instead of correction. Success can become pride instead of evidence. Reflection can remain thought instead of revision.</p>
+<p>The self-update loop is the practical mechanism that prevents this waste.</p>
+<p>It gives the self a repeatable process:</p>
+<blockquote class="blockquote">
+<p>observe<br>
+model<br>
+act<br>
+receive feedback<br>
+reflect<br>
+update<br>
+integrate<br>
+become</p>
+</blockquote>
+<p>This loop turns life into learning.</p>
+<p>It does not make life easy. It does not remove uncertainty, pain, conflict, or risk. But it gives the self a way to remain adaptive. When reality returns evidence, the self does not need to collapse, defend, or drift. It can enter the loop.</p>
+<p>The central question of this chapter is:</p>
+<blockquote class="blockquote">
+<p>How does the self observe, model, act, reflect, update, and become?</p>
+</blockquote>
+<hr>
+<section id="the-need-for-a-self-update-loop" class="level2" data-number="17.1">
+<h2 data-number="17.1" class="anchored" data-anchor-id="the-need-for-a-self-update-loop"><span class="header-section-number">17.1</span> The Need for a Self-Update Loop</h2>
+<p>A living self cannot remain fixed.</p>
+<p>The world changes.<br>
+The body changes.<br>
+Relationships change.<br>
+Work changes.<br>
+Desire changes.<br>
+Capability changes.<br>
+Values become clearer.<br>
+Old beliefs become insufficient.<br>
+Old identities become too narrow.<br>
+Old methods stop working.<br>
+New possibilities appear.<br>
+New constraints appear.</p>
+<p>If the self cannot update, it becomes inaccurate.</p>
+<p>It continues to use old models under new conditions. It repeats explanations that no longer work. It pursues goals that no longer fit. It remains loyal to identities that were built for earlier stages. It protects beliefs that reality has already disproven.</p>
+<p>The self-update loop protects against this rigidity.</p>
+<p>It allows the self to say:</p>
+<blockquote class="blockquote">
+<p>I now have new evidence.<br>
+My old model may need revision.<br>
+My method may need repair.<br>
+My goal may need clarification.<br>
+My identity may need expansion.<br>
+My environment may need redesign.<br>
+My next action must change.</p>
+</blockquote>
+<p>The opposite danger is instability.</p>
+<p>A self without structure may update too quickly. It changes direction after every emotion, abandons goals after every difficulty, absorbs every criticism, and confuses temporary discomfort with deep truth.</p>
+<p>The self-update loop also protects against this.</p>
+<p>It does not say:</p>
+<blockquote class="blockquote">
+<p>Change everything immediately.</p>
+</blockquote>
+<p>It says:</p>
+<blockquote class="blockquote">
+<p>Observe carefully.<br>
+Model clearly.<br>
+Act deliberately.<br>
+Read feedback.<br>
+Reflect honestly.<br>
+Update proportionally.<br>
+Integrate structurally.</p>
+</blockquote>
+<p>The loop gives the self both flexibility and continuity.</p>
+<hr>
+</section>
+<section id="the-basic-loop" class="level2" data-number="17.2">
+<h2 data-number="17.2" class="anchored" data-anchor-id="the-basic-loop"><span class="header-section-number">17.2</span> The Basic Loop</h2>
+<p>The self-update loop can be expressed simply:</p>
+<blockquote class="blockquote">
+<p>Observe what is happening.<br>
+Model what it means.<br>
+Act based on the current model.<br>
+Receive feedback from reality.<br>
+Reflect on the feedback.<br>
+Update the model, method, goal, or identity.<br>
+Integrate the update into the whole self-system.<br>
+Continue becoming through new action.</p>
+</blockquote>
+<p>Each step has a function.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Observe</td>
+<td>Notice experience before judgment</td>
+</tr>
+<tr class="even">
+<td>Model</td>
+<td>Give structure to what is happening</td>
+</tr>
+<tr class="odd">
+<td>Act</td>
+<td>Test the model in reality</td>
+</tr>
+<tr class="even">
+<td>Receive Feedback</td>
+<td>Let reality return information</td>
+</tr>
+<tr class="odd">
+<td>Reflect</td>
+<td>Interpret the feedback carefully</td>
+</tr>
+<tr class="even">
+<td>Update</td>
+<td>Revise what no longer fits</td>
+</tr>
+<tr class="odd">
+<td>Integrate</td>
+<td>Connect the revision to the whole self-system</td>
+</tr>
+<tr class="even">
+<td>Become</td>
+<td>Let repeated loops reshape the self over time</td>
+</tr>
+</tbody>
+</table>
+<p>The loop is simple, but not shallow.</p>
+<p>Every stage can fail.</p>
+<p>A person may not observe clearly.<br>
+They may model incorrectly.<br>
+They may avoid action.<br>
+They may ignore feedback.<br>
+They may reflect defensively.<br>
+They may update too much or too little.<br>
+They may fail to integrate.<br>
+They may repeat the loop without allowing it to change life.</p>
+<p>Therefore, the loop must be practiced.</p>
+<hr>
+</section>
+<section id="stage-one-observe" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="stage-one-observe"><span class="header-section-number">17.3</span> Stage One: Observe</h2>
+<p>Observation is the beginning of the loop.</p>
+<p>Observation means seeing what is happening before rushing into judgment, explanation, or self-attack.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>What happened?<br>
+What did I do?<br>
+What did I avoid?<br>
+What did I feel?<br>
+What result appeared?<br>
+What resistance appeared?<br>
+What repeated?<br>
+What changed?<br>
+What signal is present?</p>
+</blockquote>
+<p>Observation is not yet interpretation.</p>
+<p>This distinction is essential.</p>
+<p>A person may say:</p>
+<blockquote class="blockquote">
+<p>I failed because I am weak.</p>
+</blockquote>
+<p>But this is not observation. It is interpretation.</p>
+<p>Observation says:</p>
+<blockquote class="blockquote">
+<p>I planned to work for two hours. I delayed for ninety minutes. Before delaying, I felt unclear about the next step and afraid of producing poor work.</p>
+</blockquote>
+<p>This gives the self usable material.</p>
+<p>A person may say:</p>
+<blockquote class="blockquote">
+<p>They do not respect me.</p>
+</blockquote>
+<p>That may be true, but it is not yet clean observation.</p>
+<p>Observation says:</p>
+<blockquote class="blockquote">
+<p>I stated a boundary. They ignored it twice and continued asking for the same thing.</p>
+</blockquote>
+<p>This gives reflection something concrete.</p>
+<p>A person may say:</p>
+<blockquote class="blockquote">
+<p>I am not suited for this field.</p>
+</blockquote>
+<p>Observation says:</p>
+<blockquote class="blockquote">
+<p>I studied for three weeks, completed two exercises, avoided the project portion, and felt most blocked when the task became open-ended.</p>
+</blockquote>
+<p>Observation slows the self down.</p>
+<p>It prevents immediate collapse into story.</p>
+<hr>
+</section>
+<section id="observation-requires-specificity" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="observation-requires-specificity"><span class="header-section-number">17.4</span> Observation Requires Specificity</h2>
+<p>Good observation is specific.</p>
+<p>Vague observation produces vague reflection.</p>
+<p>A vague observation says:</p>
+<blockquote class="blockquote">
+<p>Today was bad.<br>
+I did nothing.<br>
+I was anxious.<br>
+I failed again.<br>
+I am stuck.</p>
+</blockquote>
+<p>Specific observation says:</p>
+<blockquote class="blockquote">
+<p>I slept five hours. I opened the document at 10:00, but I did not write. I checked messages repeatedly. I felt tension before starting because I did not know which section to write. By 12:00, I felt ashamed and avoided the project entirely.</p>
+</blockquote>
+<p>This level of specificity reveals structure.</p>
+<p>The problem may not be “I did nothing.”</p>
+<p>The problem may be:</p>
+<blockquote class="blockquote">
+<p>low sleep<br>
+unclear task<br>
+fear of evaluation<br>
+digital distraction<br>
+shame after delay<br>
+no recovery mechanism</p>
+</blockquote>
+<p>Specificity makes correction possible.</p>
+<p>The self should observe:</p>
+<blockquote class="blockquote">
+<p>event<br>
+action<br>
+avoidance<br>
+emotion<br>
+body state<br>
+environment<br>
+result<br>
+timing<br>
+repetition<br>
+context</p>
+</blockquote>
+<p>Observation is the raw material of self-update.</p>
+<p>If the raw material is vague, the update will be vague.</p>
+<hr>
+</section>
+<section id="stage-two-model" class="level2" data-number="17.5">
+<h2 data-number="17.5" class="anchored" data-anchor-id="stage-two-model"><span class="header-section-number">17.5</span> Stage Two: Model</h2>
+<p>After observing, the self must model.</p>
+<p>Modeling means giving structure to experience.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>What does this mean?<br>
+What pattern does this belong to?<br>
+What caused or shaped it?<br>
+What layer of the self-system is involved?<br>
+Is this about identity, belief, emotion, method, capability, environment, body, relationship, or reality?<br>
+What hypothesis explains the evidence?</p>
+</blockquote>
+<p>A model is not final truth.</p>
+<p>It is a working explanation.</p>
+<p>For example, observation says:</p>
+<blockquote class="blockquote">
+<p>I delayed the writing task again.</p>
+</blockquote>
+<p>A weak model says:</p>
+<blockquote class="blockquote">
+<p>I am lazy.</p>
+</blockquote>
+<p>A stronger model says:</p>
+<blockquote class="blockquote">
+<p>I delay when the next writing unit is undefined and the standard feels threatening.</p>
+</blockquote>
+<p>Another model says:</p>
+<blockquote class="blockquote">
+<p>I delay writing after poor sleep because my tolerance for uncertainty drops.</p>
+</blockquote>
+<p>Another model says:</p>
+<blockquote class="blockquote">
+<p>I delay this project because the goal is losing meaning.</p>
+</blockquote>
+<p>Each model leads to different action.</p>
+<p>This is why modeling matters.</p>
+<p>The self does not act directly on experience. It acts on the meaning it assigns to experience.</p>
+<p>A false model produces false correction.</p>
+<p>A better model produces better action.</p>
+<hr>
+</section>
+<section id="modeling-as-hypothesis" class="level2" data-number="17.6">
+<h2 data-number="17.6" class="anchored" data-anchor-id="modeling-as-hypothesis"><span class="header-section-number">17.6</span> Modeling as Hypothesis</h2>
+<p>A self-model should often be treated as a hypothesis.</p>
+<p>Instead of saying:</p>
+<blockquote class="blockquote">
+<p>This is definitely why I failed.</p>
+</blockquote>
+<p>The self says:</p>
+<blockquote class="blockquote">
+<p>One possible explanation is this. I need to test it.</p>
+</blockquote>
+<p>This creates humility.</p>
+<p>Experience is complex. Many causes may interact.</p>
+<p>A failed routine may involve:</p>
+<blockquote class="blockquote">
+<p>poor sleep<br>
+unclear goal<br>
+excessive task size<br>
+weak environment<br>
+lack of emotional reward<br>
+fear of failure<br>
+no feedback loop<br>
+unrealistic schedule<br>
+low value alignment</p>
+</blockquote>
+<p>The first explanation may not be the right one.</p>
+<p>Therefore, the self should model carefully.</p>
+<p>It can ask:</p>
+<blockquote class="blockquote">
+<p>What evidence supports this explanation?<br>
+What evidence contradicts it?<br>
+What else could explain this?<br>
+Is this a one-time event or a repeated pattern?<br>
+What small test could clarify the cause?</p>
+</blockquote>
+<p>Modeling becomes powerful when it remains testable.</p>
+<p>A model should not become another prison.</p>
+<p>It should guide action and remain open to correction.</p>
+<hr>
+</section>
+<section id="the-layers-of-modeling" class="level2" data-number="17.7">
+<h2 data-number="17.7" class="anchored" data-anchor-id="the-layers-of-modeling"><span class="header-section-number">17.7</span> The Layers of Modeling</h2>
+<p>The self can model experience at different layers.</p>
+<section id="behavior-layer" class="level3" data-number="17.7.1">
+<h3 data-number="17.7.1" class="anchored" data-anchor-id="behavior-layer"><span class="header-section-number">17.7.1</span> Behavior Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What action happened or did not happen?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I avoided the task.</p>
+</blockquote>
+</section>
+<section id="emotion-layer" class="level3" data-number="17.7.2">
+<h3 data-number="17.7.2" class="anchored" data-anchor-id="emotion-layer"><span class="header-section-number">17.7.2</span> Emotion Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What emotion appeared before, during, or after the action?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>Fear appeared before starting; shame appeared after delay.</p>
+</blockquote>
+</section>
+<section id="body-layer" class="level3" data-number="17.7.3">
+<h3 data-number="17.7.3" class="anchored" data-anchor-id="body-layer"><span class="header-section-number">17.7.3</span> Body Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What physical state shaped the event?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I was sleep-deprived and tense.</p>
+</blockquote>
+</section>
+<section id="method-layer" class="level3" data-number="17.7.4">
+<h3 data-number="17.7.4" class="anchored" data-anchor-id="method-layer"><span class="header-section-number">17.7.4</span> Method Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>Did the current method support action?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>The task was too vague and had no next step.</p>
+</blockquote>
+</section>
+<section id="capability-layer" class="level3" data-number="17.7.5">
+<h3 data-number="17.7.5" class="anchored" data-anchor-id="capability-layer"><span class="header-section-number">17.7.5</span> Capability Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>Was a skill or capacity missing?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I lacked the ability to break the task into units.</p>
+</blockquote>
+</section>
+<section id="belief-layer" class="level3" data-number="17.7.6">
+<h3 data-number="17.7.6" class="anchored" data-anchor-id="belief-layer"><span class="header-section-number">17.7.6</span> Belief Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What belief was operating?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I believed that a weak draft would prove I am not good enough.</p>
+</blockquote>
+</section>
+<section id="identity-layer" class="level3" data-number="17.7.7">
+<h3 data-number="17.7.7" class="anchored" data-anchor-id="identity-layer"><span class="header-section-number">17.7.7</span> Identity Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What self-description was threatened?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I want to see myself as capable, so beginner-level work feels dangerous.</p>
+</blockquote>
+</section>
+<section id="environment-layer" class="level3" data-number="17.7.8">
+<h3 data-number="17.7.8" class="anchored" data-anchor-id="environment-layer"><span class="header-section-number">17.7.8</span> Environment Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What condition supported or blocked action?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>My phone was beside me and messages were open.</p>
+</blockquote>
+</section>
+<section id="value-layer" class="level3" data-number="17.7.9">
+<h3 data-number="17.7.9" class="anchored" data-anchor-id="value-layer"><span class="header-section-number">17.7.9</span> Value Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>Did the action connect to what matters?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>The project may have become disconnected from my current value.</p>
+</blockquote>
+</section>
+<section id="reality-layer" class="level3" data-number="17.7.10">
+<h3 data-number="17.7.10" class="anchored" data-anchor-id="reality-layer"><span class="header-section-number">17.7.10</span> Reality Layer</h3>
+<p>Question:</p>
+<blockquote class="blockquote">
+<p>What external constraint or condition mattered?</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>The deadline was unrealistic for the current workload.</p>
+</blockquote>
+<p>Layered modeling prevents oversimplification.</p>
+<p>The self learns to ask:</p>
+<blockquote class="blockquote">
+<p>Which layer is active here?</p>
+</blockquote>
+<p>This makes update more precise.</p>
+<hr>
+</section>
+</section>
+<section id="stage-three-act" class="level2" data-number="17.8">
+<h2 data-number="17.8" class="anchored" data-anchor-id="stage-three-act"><span class="header-section-number">17.8</span> Stage Three: Act</h2>
+<p>The self-update loop requires action.</p>
+<p>Observation and modeling are not enough.</p>
+<p>The self must act in order to test the model and create new evidence.</p>
+<p>Action asks:</p>
+<blockquote class="blockquote">
+<p>What should I do next based on this model?</p>
+</blockquote>
+<p>If the model is:</p>
+<blockquote class="blockquote">
+<p>I avoid writing when the next unit is unclear.</p>
+</blockquote>
+<p>Then the action is:</p>
+<blockquote class="blockquote">
+<p>Define one small writing unit before beginning.</p>
+</blockquote>
+<p>If the model is:</p>
+<blockquote class="blockquote">
+<p>I collapse after criticism because I treat it as identity verdict.</p>
+</blockquote>
+<p>Then the action is:</p>
+<blockquote class="blockquote">
+<p>After receiving criticism, write a correction record before drawing identity conclusions.</p>
+</blockquote>
+<p>If the model is:</p>
+<blockquote class="blockquote">
+<p>My goal is losing meaning because it was borrowed.</p>
+</blockquote>
+<p>Then the action is:</p>
+<blockquote class="blockquote">
+<p>Review the value behind the goal and run a small experiment in an alternative direction.</p>
+</blockquote>
+<p>If the model is:</p>
+<blockquote class="blockquote">
+<p>My body cannot support this rhythm.</p>
+</blockquote>
+<p>Then the action is:</p>
+<blockquote class="blockquote">
+<p>Reduce load, repair sleep, and redesign the schedule.</p>
+</blockquote>
+<p>Action should be concrete.</p>
+<p>The loop does not advance through vague intention.</p>
+<p>It advances through testable movement.</p>
+<hr>
+</section>
+<section id="action-as-experiment" class="level2" data-number="17.9">
+<h2 data-number="17.9" class="anchored" data-anchor-id="action-as-experiment"><span class="header-section-number">17.9</span> Action as Experiment</h2>
+<p>In the self-update loop, action is often an experiment.</p>
+<p>The self does not always know the answer.</p>
+<p>It tests.</p>
+<p>Instead of saying:</p>
+<blockquote class="blockquote">
+<p>I must fix my entire life.</p>
+</blockquote>
+<p>The self says:</p>
+<blockquote class="blockquote">
+<p>I will test one change and observe what happens.</p>
+</blockquote>
+<p>Instead of saying:</p>
+<blockquote class="blockquote">
+<p>I must become disciplined.</p>
+</blockquote>
+<p>The self says:</p>
+<blockquote class="blockquote">
+<p>I will define one morning work block for five days and review the result.</p>
+</blockquote>
+<p>Instead of saying:</p>
+<blockquote class="blockquote">
+<p>I must become more honest.</p>
+</blockquote>
+<p>The self says:</p>
+<blockquote class="blockquote">
+<p>I will state one clear boundary in one real conversation and observe the outcome.</p>
+</blockquote>
+<p>Instead of saying:</p>
+<blockquote class="blockquote">
+<p>I must change career.</p>
+</blockquote>
+<p>The self says:</p>
+<blockquote class="blockquote">
+<p>I will build one small project in the target field and see what it reveals about interest, capability, and reality.</p>
+</blockquote>
+<p>Experiment reduces pressure.</p>
+<p>The result is not only success or failure.</p>
+<p>The result is information.</p>
+<p>This makes action less threatening and more useful.</p>
+<p>A self that experiments can learn faster than a self that waits for certainty.</p>
+<hr>
+</section>
+<section id="stage-four-receive-feedback" class="level2" data-number="17.10">
+<h2 data-number="17.10" class="anchored" data-anchor-id="stage-four-receive-feedback"><span class="header-section-number">17.10</span> Stage Four: Receive Feedback</h2>
+<p>After action, reality returns feedback.</p>
+<p>Feedback may come as:</p>
+<blockquote class="blockquote">
+<p>result<br>
+failure<br>
+progress<br>
+resistance<br>
+emotion<br>
+bodily response<br>
+reaction from others<br>
+energy change<br>
+opportunity<br>
+conflict<br>
+delay<br>
+repeated pattern<br>
+unexpected consequence</p>
+</blockquote>
+<p>The self must receive this feedback.</p>
+<p>Receiving feedback means allowing the result to matter.</p>
+<p>A defensive self may reject feedback.</p>
+<p>It says:</p>
+<blockquote class="blockquote">
+<p>This does not count.<br>
+This was not my fault.<br>
+They are wrong.<br>
+The result means nothing.</p>
+</blockquote>
+<p>A collapsing self may over-identify with feedback.</p>
+<p>It says:</p>
+<blockquote class="blockquote">
+<p>This proves I am hopeless.<br>
+This failure defines me.<br>
+This rejection means I should stop.</p>
+</blockquote>
+<p>A reflective self receives feedback differently.</p>
+<p>It says:</p>
+<blockquote class="blockquote">
+<p>Reality has returned information. I need to read it.</p>
+</blockquote>
+<p>Feedback must be neither worshiped nor dismissed.</p>
+<p>It must be interpreted.</p>
+<hr>
+</section>
+<section id="feedback-must-be-weighted" class="level2" data-number="17.11">
+<h2 data-number="17.11" class="anchored" data-anchor-id="feedback-must-be-weighted"><span class="header-section-number">17.11</span> Feedback Must Be Weighted</h2>
+<p>Not all feedback has equal weight.</p>
+<p>One bad result may be noise.</p>
+<p>Repeated bad results may show structure.</p>
+<p>One person’s criticism may be biased.</p>
+<p>Multiple trusted sources saying similar things may reveal a pattern.</p>
+<p>One day of fatigue may be temporary.</p>
+<p>Weeks of fatigue may indicate bodily or life-structure failure.</p>
+<p>One moment of fear may not mean danger.</p>
+<p>Repeated fear around the same action may reveal a belief, wound, or real risk.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>Is this feedback isolated or repeated?<br>
+Is it strong or weak?<br>
+Is the source reliable?<br>
+Is the condition normal or unusual?<br>
+Does this feedback match other evidence?<br>
+Does it require immediate change, further testing, or simple recording?</p>
+</blockquote>
+<p>Weighting feedback prevents overreaction.</p>
+<p>It also prevents denial.</p>
+<p>The self should not rewrite its identity after one signal.</p>
+<p>But it should not ignore repeated evidence.</p>
+<hr>
+</section>
+<section id="stage-five-reflect" class="level2" data-number="17.12">
+<h2 data-number="17.12" class="anchored" data-anchor-id="stage-five-reflect"><span class="header-section-number">17.12</span> Stage Five: Reflect</h2>
+<p>Reflection interprets feedback.</p>
+<p>It asks:</p>
+<blockquote class="blockquote">
+<p>What does this feedback reveal?<br>
+What was confirmed?<br>
+What was challenged?<br>
+What did I misunderstand?<br>
+What worked?<br>
+What failed?<br>
+What pattern is visible?<br>
+What needs correction?</p>
+</blockquote>
+<p>Reflection is the bridge between feedback and update.</p>
+<p>Without reflection, feedback remains raw.</p>
+<p>The self may feel pain but not learn.</p>
+<p>It may feel pride but not understand success.</p>
+<p>It may receive criticism but not know what to change.</p>
+<p>Reflection organizes the return signal.</p>
+<p>For example:</p>
+<p>Action:</p>
+<blockquote class="blockquote">
+<p>I defined a small writing unit before working.</p>
+</blockquote>
+<p>Feedback:</p>
+<blockquote class="blockquote">
+<p>I wrote for ninety minutes with less avoidance.</p>
+</blockquote>
+<p>Reflection:</p>
+<blockquote class="blockquote">
+<p>The model may be correct: my avoidance is strongly connected to task ambiguity. Clear units reduce resistance.</p>
+</blockquote>
+<p>Action:</p>
+<blockquote class="blockquote">
+<p>I stated a boundary.</p>
+</blockquote>
+<p>Feedback:</p>
+<blockquote class="blockquote">
+<p>I felt guilt, but the other person accepted it.</p>
+</blockquote>
+<p>Reflection:</p>
+<blockquote class="blockquote">
+<p>My fear of rejection was stronger than the actual reaction. Boundary practice may be safe in some relationships.</p>
+</blockquote>
+<p>Action:</p>
+<blockquote class="blockquote">
+<p>I studied for two weeks using passive reading.</p>
+</blockquote>
+<p>Feedback:</p>
+<blockquote class="blockquote">
+<p>I could not solve practice questions.</p>
+</blockquote>
+<p>Reflection:</p>
+<blockquote class="blockquote">
+<p>Understanding text is not enough. The method needs active recall and problem practice.</p>
+</blockquote>
+<p>Reflection extracts the lesson.</p>
+<hr>
+</section>
+<section id="reflection-must-separate-signal-from-story" class="level2" data-number="17.13">
+<h2 data-number="17.13" class="anchored" data-anchor-id="reflection-must-separate-signal-from-story"><span class="header-section-number">17.13</span> Reflection Must Separate Signal From Story</h2>
+<p>Feedback often arrives with emotional story.</p>
+<p>A failed attempt may come with shame.</p>
+<p>A rejection may come with abandonment fear.</p>
+<p>A conflict may come with anger.</p>
+<p>A slow result may come with despair.</p>
+<p>Reflection must separate signal from story.</p>
+<p>Signal:</p>
+<blockquote class="blockquote">
+<p>The method did not produce the result.</p>
+</blockquote>
+<p>Story:</p>
+<blockquote class="blockquote">
+<p>I am incapable.</p>
+</blockquote>
+<p>Signal:</p>
+<blockquote class="blockquote">
+<p>This person did not agree.</p>
+</blockquote>
+<p>Story:</p>
+<blockquote class="blockquote">
+<p>Everyone will reject me.</p>
+</blockquote>
+<p>Signal:</p>
+<blockquote class="blockquote">
+<p>The task was harder than expected.</p>
+</blockquote>
+<p>Story:</p>
+<blockquote class="blockquote">
+<p>I should never have tried.</p>
+</blockquote>
+<p>Signal:</p>
+<blockquote class="blockquote">
+<p>I felt exhausted after three weeks.</p>
+</blockquote>
+<p>Story:</p>
+<blockquote class="blockquote">
+<p>I have no discipline.</p>
+</blockquote>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>What is the actual signal?<br>
+What story did my emotion attach to it?<br>
+Is the story supported by evidence?<br>
+What more accurate interpretation is available?</p>
+</blockquote>
+<p>This prevents feedback from becoming distortion.</p>
+<p>Reflection protects the self from both false comfort and false condemnation.</p>
+<hr>
+</section>
+<section id="stage-six-update" class="level2" data-number="17.14">
+<h2 data-number="17.14" class="anchored" data-anchor-id="stage-six-update"><span class="header-section-number">17.14</span> Stage Six: Update</h2>
+<p>Update is the structural revision produced by reflection.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>What must change now?</p>
+</blockquote>
+<p>An update may change:</p>
+<blockquote class="blockquote">
+<p>self-understanding<br>
+belief<br>
+identity<br>
+goal<br>
+method<br>
+environment<br>
+schedule<br>
+relationship boundary<br>
+capability plan<br>
+body rhythm<br>
+feedback system<br>
+review practice<br>
+life direction</p>
+</blockquote>
+<p>Update should be proportional to evidence.</p>
+<p>A small local failure may require a small method adjustment.</p>
+<p>Repeated failure may require deeper redesign.</p>
+<p>A major transition may require identity and life-structure revision.</p>
+<p>For example:</p>
+<p>Observation:</p>
+<blockquote class="blockquote">
+<p>I keep avoiding this goal.</p>
+</blockquote>
+<p>Model:</p>
+<blockquote class="blockquote">
+<p>The goal may be borrowed and not value-aligned.</p>
+</blockquote>
+<p>Action:</p>
+<blockquote class="blockquote">
+<p>I tested work related to the goal for two weeks.</p>
+</blockquote>
+<p>Feedback:</p>
+<blockquote class="blockquote">
+<p>I felt no meaningful engagement, only status anxiety.</p>
+</blockquote>
+<p>Reflection:</p>
+<blockquote class="blockquote">
+<p>The goal is attached to image more than value.</p>
+</blockquote>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>Release the old goal form. Preserve the value of capability and recognition, but find a more fitting direction.</p>
+</blockquote>
+<p>Another example:</p>
+<p>Observation:</p>
+<blockquote class="blockquote">
+<p>I repeatedly fail to study at night.</p>
+</blockquote>
+<p>Model:</p>
+<blockquote class="blockquote">
+<p>Evening energy is too low.</p>
+</blockquote>
+<p>Action:</p>
+<blockquote class="blockquote">
+<p>Test morning study for one week.</p>
+</blockquote>
+<p>Feedback:</p>
+<blockquote class="blockquote">
+<p>Morning study works better.</p>
+</blockquote>
+<p>Reflection:</p>
+<blockquote class="blockquote">
+<p>The issue is rhythm, not lack of seriousness.</p>
+</blockquote>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>Make morning the core study block; evening becomes review or recovery.</p>
+</blockquote>
+<p>Update makes learning real.</p>
+<p>Without update, reflection remains incomplete.</p>
+<hr>
+</section>
+<section id="types-of-update" class="level2" data-number="17.15">
+<h2 data-number="17.15" class="anchored" data-anchor-id="types-of-update"><span class="header-section-number">17.15</span> Types of Update</h2>
+<p>There are different types of update.</p>
+<section id="model-update" class="level3" data-number="17.15.1">
+<h3 data-number="17.15.1" class="anchored" data-anchor-id="model-update"><span class="header-section-number">17.15.1</span> Model Update</h3>
+<p>The self changes its explanation.</p>
+<blockquote class="blockquote">
+<p>I thought I was lazy. Now I understand that ambiguity and exhaustion trigger avoidance.</p>
+</blockquote>
+</section>
+<section id="belief-update" class="level3" data-number="17.15.2">
+<h3 data-number="17.15.2" class="anchored" data-anchor-id="belief-update"><span class="header-section-number">17.15.2</span> Belief Update</h3>
+<p>The self changes an operating rule.</p>
+<blockquote class="blockquote">
+<p>I thought asking for help meant weakness. Now I see it can be part of responsible execution.</p>
+</blockquote>
+</section>
+<section id="identity-update" class="level3" data-number="17.15.3">
+<h3 data-number="17.15.3" class="anchored" data-anchor-id="identity-update"><span class="header-section-number">17.15.3</span> Identity Update</h3>
+<p>The self changes self-description.</p>
+<blockquote class="blockquote">
+<p>I am no longer only a planner. I am becoming someone who finishes small units.</p>
+</blockquote>
+</section>
+<section id="goal-update" class="level3" data-number="17.15.4">
+<h3 data-number="17.15.4" class="anchored" data-anchor-id="goal-update"><span class="header-section-number">17.15.4</span> Goal Update</h3>
+<p>The self changes direction or target.</p>
+<blockquote class="blockquote">
+<p>This goal is too broad. I will narrow it to one concrete project.</p>
+</blockquote>
+</section>
+<section id="method-update" class="level3" data-number="17.15.5">
+<h3 data-number="17.15.5" class="anchored" data-anchor-id="method-update"><span class="header-section-number">17.15.5</span> Method Update</h3>
+<p>The self changes the action system.</p>
+<blockquote class="blockquote">
+<p>I will replace open-ended work sessions with defined output blocks.</p>
+</blockquote>
+</section>
+<section id="environment-update" class="level3" data-number="17.15.6">
+<h3 data-number="17.15.6" class="anchored" data-anchor-id="environment-update"><span class="header-section-number">17.15.6</span> Environment Update</h3>
+<p>The self changes conditions.</p>
+<blockquote class="blockquote">
+<p>I will remove the phone from the workspace and block distracting sites during deep work.</p>
+</blockquote>
+</section>
+<section id="capability-update" class="level3" data-number="17.15.7">
+<h3 data-number="17.15.7" class="anchored" data-anchor-id="capability-update"><span class="header-section-number">17.15.7</span> Capability Update</h3>
+<p>The self changes the training plan.</p>
+<blockquote class="blockquote">
+<p>I need to build feedback tolerance before increasing public exposure.</p>
+</blockquote>
+</section>
+<section id="relationship-update" class="level3" data-number="17.15.8">
+<h3 data-number="17.15.8" class="anchored" data-anchor-id="relationship-update"><span class="header-section-number">17.15.8</span> Relationship Update</h3>
+<p>The self changes relational role or boundary.</p>
+<blockquote class="blockquote">
+<p>I will no longer agree immediately. I will pause before committing.</p>
+</blockquote>
+</section>
+<section id="body-update" class="level3" data-number="17.15.9">
+<h3 data-number="17.15.9" class="anchored" data-anchor-id="body-update"><span class="header-section-number">17.15.9</span> Body Update</h3>
+<p>The self changes embodied rhythm.</p>
+<blockquote class="blockquote">
+<p>I must repair sleep before increasing workload.</p>
+</blockquote>
+<p>Each update changes a different layer.</p>
+<p>A good update names the layer clearly.</p>
+<hr>
+</section>
+</section>
+<section id="stage-seven-integrate" class="level2" data-number="17.16">
+<h2 data-number="17.16" class="anchored" data-anchor-id="stage-seven-integrate"><span class="header-section-number">17.16</span> Stage Seven: Integrate</h2>
+<p>An update must be integrated.</p>
+<p>Integration asks:</p>
+<blockquote class="blockquote">
+<p>How does this update affect the whole self-system?</p>
+</blockquote>
+<p>A method update may require environment change.</p>
+<p>A goal update may require identity change.</p>
+<p>A belief update may require emotional training.</p>
+<p>A body update may require schedule change.</p>
+<p>A relationship update may require boundary language and social repositioning.</p>
+<p>A capability update may require new resources, teachers, tools, or practice time.</p>
+<p>Without integration, updates remain isolated.</p>
+<p>For example:</p>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>I need to write in the morning.</p>
+</blockquote>
+<p>Integration asks:</p>
+<blockquote class="blockquote">
+<p>What sleep schedule supports this?<br>
+What evening routine protects it?<br>
+What environment is needed?<br>
+What task should be prepared the night before?<br>
+What relationship boundaries protect that time?</p>
+</blockquote>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>I need to become more visible professionally.</p>
+</blockquote>
+<p>Integration asks:</p>
+<blockquote class="blockquote">
+<p>What belief about visibility must change?<br>
+What fear will appear?<br>
+What capability must be built?<br>
+What output must be published?<br>
+What social field must recognize the work?<br>
+What environment supports consistent production?</p>
+</blockquote>
+<p>Integration turns update into life design.</p>
+<hr>
+</section>
+<section id="stage-eight-become" class="level2" data-number="17.17">
+<h2 data-number="17.17" class="anchored" data-anchor-id="stage-eight-become"><span class="header-section-number">17.17</span> Stage Eight: Become</h2>
+<p>Becoming is the accumulated result of repeated loops.</p>
+<p>One loop may produce one correction.</p>
+<p>Many loops produce transformation.</p>
+<p>The self observes, models, acts, receives feedback, reflects, updates, integrates, and acts again.</p>
+<p>Over time:</p>
+<blockquote class="blockquote">
+<p>beliefs become more accurate<br>
+identity becomes more evidence-based<br>
+methods become more effective<br>
+goals become more aligned<br>
+capability becomes stronger<br>
+environment becomes more supportive<br>
+relationships become more honest<br>
+body rhythms become more respected<br>
+action becomes more coherent<br>
+failure becomes more usable<br>
+life becomes less accidental</p>
+</blockquote>
+<p>This is becoming.</p>
+<p>Becoming is not a mystical event.</p>
+<p>It is the long-term effect of updateable living.</p>
+<p>The self becomes through repeated contact with evidence and repeated revision of structure.</p>
+<hr>
+</section>
+<section id="the-loop-in-a-simple-example" class="level2" data-number="17.18">
+<h2 data-number="17.18" class="anchored" data-anchor-id="the-loop-in-a-simple-example"><span class="header-section-number">17.18</span> The Loop in a Simple Example</h2>
+<p>A person wants to write consistently.</p>
+<section id="observe" class="level3" data-number="17.18.1">
+<h3 data-number="17.18.1" class="anchored" data-anchor-id="observe"><span class="header-section-number">17.18.1</span> Observe</h3>
+<blockquote class="blockquote">
+<p>I avoid writing three days in a row.</p>
+</blockquote>
+</section>
+<section id="model" class="level3" data-number="17.18.2">
+<h3 data-number="17.18.2" class="anchored" data-anchor-id="model"><span class="header-section-number">17.18.2</span> Model</h3>
+<blockquote class="blockquote">
+<p>I may be avoiding because the next section is undefined and I fear writing something weak.</p>
+</blockquote>
+</section>
+<section id="act" class="level3" data-number="17.18.3">
+<h3 data-number="17.18.3" class="anchored" data-anchor-id="act"><span class="header-section-number">17.18.3</span> Act</h3>
+<blockquote class="blockquote">
+<p>I define one small section and write a rough draft for forty-five minutes.</p>
+</blockquote>
+</section>
+<section id="receive-feedback" class="level3" data-number="17.18.4">
+<h3 data-number="17.18.4" class="anchored" data-anchor-id="receive-feedback"><span class="header-section-number">17.18.4</span> Receive Feedback</h3>
+<blockquote class="blockquote">
+<p>I start more easily and produce a usable rough paragraph, but I still feel discomfort.</p>
+</blockquote>
+</section>
+<section id="reflect" class="level3" data-number="17.18.5">
+<h3 data-number="17.18.5" class="anchored" data-anchor-id="reflect"><span class="header-section-number">17.18.5</span> Reflect</h3>
+<blockquote class="blockquote">
+<p>Clear task definition reduces avoidance. The fear of weak writing remains, but it is survivable.</p>
+</blockquote>
+</section>
+<section id="update" class="level3" data-number="17.18.6">
+<h3 data-number="17.18.6" class="anchored" data-anchor-id="update"><span class="header-section-number">17.18.6</span> Update</h3>
+<blockquote class="blockquote">
+<p>Writing sessions should begin with a defined unit and permission for rough output.</p>
+</blockquote>
+</section>
+<section id="integrate" class="level3" data-number="17.18.7">
+<h3 data-number="17.18.7" class="anchored" data-anchor-id="integrate"><span class="header-section-number">17.18.7</span> Integrate</h3>
+<blockquote class="blockquote">
+<p>Prepare tomorrow’s writing unit the night before. Keep the draft open. Review output weekly instead of judging every paragraph immediately.</p>
+</blockquote>
+</section>
+<section id="become" class="level3" data-number="17.18.8">
+<h3 data-number="17.18.8" class="anchored" data-anchor-id="become"><span class="header-section-number">17.18.8</span> Become</h3>
+<blockquote class="blockquote">
+<p>After repeated loops, the person becomes someone who writes through defined practice rather than waiting for confidence.</p>
+</blockquote>
+<p>The transformation begins small.</p>
+<p>But the loop can change identity.</p>
+<hr>
+</section>
+</section>
+<section id="the-loop-in-failure" class="level2" data-number="17.19">
+<h2 data-number="17.19" class="anchored" data-anchor-id="the-loop-in-failure"><span class="header-section-number">17.19</span> The Loop in Failure</h2>
+<p>A person fails an important exam or project.</p>
+<section id="observe-1" class="level3" data-number="17.19.1">
+<h3 data-number="17.19.1" class="anchored" data-anchor-id="observe-1"><span class="header-section-number">17.19.1</span> Observe</h3>
+<blockquote class="blockquote">
+<p>I failed the exam despite studying many hours.</p>
+</blockquote>
+</section>
+<section id="model-1" class="level3" data-number="17.19.2">
+<h3 data-number="17.19.2" class="anchored" data-anchor-id="model-1"><span class="header-section-number">17.19.2</span> Model</h3>
+<blockquote class="blockquote">
+<p>My method may have been passive. I read notes but did not practice retrieval or solve enough problems under test conditions.</p>
+</blockquote>
+</section>
+<section id="act-1" class="level3" data-number="17.19.3">
+<h3 data-number="17.19.3" class="anchored" data-anchor-id="act-1"><span class="header-section-number">17.19.3</span> Act</h3>
+<blockquote class="blockquote">
+<p>I test a new method: active recall, practice questions, error log, and weekly timed review.</p>
+</blockquote>
+</section>
+<section id="receive-feedback-1" class="level3" data-number="17.19.4">
+<h3 data-number="17.19.4" class="anchored" data-anchor-id="receive-feedback-1"><span class="header-section-number">17.19.4</span> Receive Feedback</h3>
+<blockquote class="blockquote">
+<p>Practice scores improve, and error patterns become clearer.</p>
+</blockquote>
+</section>
+<section id="reflect-1" class="level3" data-number="17.19.5">
+<h3 data-number="17.19.5" class="anchored" data-anchor-id="reflect-1"><span class="header-section-number">17.19.5</span> Reflect</h3>
+<blockquote class="blockquote">
+<p>The issue was not simple incapability. The old method did not match the evaluation standard.</p>
+</blockquote>
+</section>
+<section id="update-1" class="level3" data-number="17.19.6">
+<h3 data-number="17.19.6" class="anchored" data-anchor-id="update-1"><span class="header-section-number">17.19.6</span> Update</h3>
+<blockquote class="blockquote">
+<p>My learning model changes: understanding must be tested through retrieval and application.</p>
+</blockquote>
+</section>
+<section id="integrate-1" class="level3" data-number="17.19.7">
+<h3 data-number="17.19.7" class="anchored" data-anchor-id="integrate-1"><span class="header-section-number">17.19.7</span> Integrate</h3>
+<blockquote class="blockquote">
+<p>Future learning systems must include practice, feedback, error review, and performance simulation.</p>
+</blockquote>
+</section>
+<section id="become-1" class="level3" data-number="17.19.8">
+<h3 data-number="17.19.8" class="anchored" data-anchor-id="become-1"><span class="header-section-number">17.19.8</span> Become</h3>
+<blockquote class="blockquote">
+<p>The person becomes less likely to interpret failure as identity collapse and more likely to diagnose method.</p>
+</blockquote>
+<p>Failure becomes architecture.</p>
+<hr>
+</section>
+</section>
+<section id="the-loop-in-relationship" class="level2" data-number="17.20">
+<h2 data-number="17.20" class="anchored" data-anchor-id="the-loop-in-relationship"><span class="header-section-number">17.20</span> The Loop in Relationship</h2>
+<p>A person repeatedly feels resentment in relationships.</p>
+<section id="observe-2" class="level3" data-number="17.20.1">
+<h3 data-number="17.20.1" class="anchored" data-anchor-id="observe-2"><span class="header-section-number">17.20.1</span> Observe</h3>
+<blockquote class="blockquote">
+<p>I feel resentful after agreeing to help again.</p>
+</blockquote>
+</section>
+<section id="model-2" class="level3" data-number="17.20.2">
+<h3 data-number="17.20.2" class="anchored" data-anchor-id="model-2"><span class="header-section-number">17.20.2</span> Model</h3>
+<blockquote class="blockquote">
+<p>I may be saying yes too quickly because I fear disappointing people.</p>
+</blockquote>
+</section>
+<section id="act-2" class="level3" data-number="17.20.3">
+<h3 data-number="17.20.3" class="anchored" data-anchor-id="act-2"><span class="header-section-number">17.20.3</span> Act</h3>
+<blockquote class="blockquote">
+<p>I pause before agreeing and say, “I need to check my capacity before I commit.”</p>
+</blockquote>
+</section>
+<section id="receive-feedback-2" class="level3" data-number="17.20.4">
+<h3 data-number="17.20.4" class="anchored" data-anchor-id="receive-feedback-2"><span class="header-section-number">17.20.4</span> Receive Feedback</h3>
+<blockquote class="blockquote">
+<p>I feel guilt, but the other person accepts the pause.</p>
+</blockquote>
+</section>
+<section id="reflect-2" class="level3" data-number="17.20.5">
+<h3 data-number="17.20.5" class="anchored" data-anchor-id="reflect-2"><span class="header-section-number">17.20.5</span> Reflect</h3>
+<blockquote class="blockquote">
+<p>My fear was stronger than the actual consequence. Pausing protects both honesty and relationship quality.</p>
+</blockquote>
+</section>
+<section id="update-2" class="level3" data-number="17.20.6">
+<h3 data-number="17.20.6" class="anchored" data-anchor-id="update-2"><span class="header-section-number">17.20.6</span> Update</h3>
+<blockquote class="blockquote">
+<p>I am not required to answer immediately. Boundaries can be part of care.</p>
+</blockquote>
+</section>
+<section id="integrate-2" class="level3" data-number="17.20.7">
+<h3 data-number="17.20.7" class="anchored" data-anchor-id="integrate-2"><span class="header-section-number">17.20.7</span> Integrate</h3>
+<blockquote class="blockquote">
+<p>Add a default pause before commitments. Review obligations weekly. Practice direct language.</p>
+</blockquote>
+</section>
+<section id="become-2" class="level3" data-number="17.20.8">
+<h3 data-number="17.20.8" class="anchored" data-anchor-id="become-2"><span class="header-section-number">17.20.8</span> Become</h3>
+<blockquote class="blockquote">
+<p>The person becomes someone who protects capacity before resentment accumulates.</p>
+</blockquote>
+<p>Relationship transformation begins through repeated loop practice.</p>
+<hr>
+</section>
+</section>
+<section id="the-loop-in-career-transition" class="level2" data-number="17.21">
+<h2 data-number="17.21" class="anchored" data-anchor-id="the-loop-in-career-transition"><span class="header-section-number">17.21</span> The Loop in Career Transition</h2>
+<p>A person feels the current career no longer fits.</p>
+<section id="observe-3" class="level3" data-number="17.21.1">
+<h3 data-number="17.21.1" class="anchored" data-anchor-id="observe-3"><span class="header-section-number">17.21.1</span> Observe</h3>
+<blockquote class="blockquote">
+<p>I feel repeated exhaustion, low growth, and envy toward people building in another field.</p>
+</blockquote>
+</section>
+<section id="model-3" class="level3" data-number="17.21.2">
+<h3 data-number="17.21.2" class="anchored" data-anchor-id="model-3"><span class="header-section-number">17.21.2</span> Model</h3>
+<blockquote class="blockquote">
+<p>The issue may not be temporary fatigue. It may be structural misalignment between current work and future direction.</p>
+</blockquote>
+</section>
+<section id="act-3" class="level3" data-number="17.21.3">
+<h3 data-number="17.21.3" class="anchored" data-anchor-id="act-3"><span class="header-section-number">17.21.3</span> Act</h3>
+<blockquote class="blockquote">
+<p>I explore the target field through research, conversations, and one small project.</p>
+</blockquote>
+</section>
+<section id="receive-feedback-3" class="level3" data-number="17.21.4">
+<h3 data-number="17.21.4" class="anchored" data-anchor-id="receive-feedback-3"><span class="header-section-number">17.21.4</span> Receive Feedback</h3>
+<blockquote class="blockquote">
+<p>The work feels difficult but meaningful. Skill gaps become visible. Market requirements are clearer.</p>
+</blockquote>
+</section>
+<section id="reflect-3" class="level3" data-number="17.21.5">
+<h3 data-number="17.21.5" class="anchored" data-anchor-id="reflect-3"><span class="header-section-number">17.21.5</span> Reflect</h3>
+<blockquote class="blockquote">
+<p>The direction has real energy, but transition requires capability building, financial runway, and proof of work.</p>
+</blockquote>
+</section>
+<section id="update-3" class="level3" data-number="17.21.6">
+<h3 data-number="17.21.6" class="anchored" data-anchor-id="update-3"><span class="header-section-number">17.21.6</span> Update</h3>
+<blockquote class="blockquote">
+<p>The goal changes from vague escape to staged career transition.</p>
+</blockquote>
+</section>
+<section id="integrate-3" class="level3" data-number="17.21.7">
+<h3 data-number="17.21.7" class="anchored" data-anchor-id="integrate-3"><span class="header-section-number">17.21.7</span> Integrate</h3>
+<blockquote class="blockquote">
+<p>Build a six-month capability plan, financial plan, portfolio plan, and review rhythm.</p>
+</blockquote>
+</section>
+<section id="become-3" class="level3" data-number="17.21.8">
+<h3 data-number="17.21.8" class="anchored" data-anchor-id="become-3"><span class="header-section-number">17.21.8</span> Become</h3>
+<blockquote class="blockquote">
+<p>The person becomes someone actively constructing the next professional identity rather than only fantasizing about leaving.</p>
+</blockquote>
+<p>The loop converts dissatisfaction into strategy.</p>
+<hr>
+</section>
+</section>
+<section id="the-loop-in-identity-change" class="level2" data-number="17.22">
+<h2 data-number="17.22" class="anchored" data-anchor-id="the-loop-in-identity-change"><span class="header-section-number">17.22</span> The Loop in Identity Change</h2>
+<p>A person believes:</p>
+<blockquote class="blockquote">
+<p>I am not someone who can lead.</p>
+</blockquote>
+<section id="observe-4" class="level3" data-number="17.22.1">
+<h3 data-number="17.22.1" class="anchored" data-anchor-id="observe-4"><span class="header-section-number">17.22.1</span> Observe</h3>
+<blockquote class="blockquote">
+<p>People repeatedly ask me to organize, explain, and make decisions.</p>
+</blockquote>
+</section>
+<section id="model-4" class="level3" data-number="17.22.2">
+<h3 data-number="17.22.2" class="anchored" data-anchor-id="model-4"><span class="header-section-number">17.22.2</span> Model</h3>
+<blockquote class="blockquote">
+<p>My identity may be outdated. I may have leadership capacity in structured knowledge contexts, but fear social exposure.</p>
+</blockquote>
+</section>
+<section id="act-4" class="level3" data-number="17.22.3">
+<h3 data-number="17.22.3" class="anchored" data-anchor-id="act-4"><span class="header-section-number">17.22.3</span> Act</h3>
+<blockquote class="blockquote">
+<p>I accept a small leadership role with clear boundaries.</p>
+</blockquote>
+</section>
+<section id="receive-feedback-4" class="level3" data-number="17.22.4">
+<h3 data-number="17.22.4" class="anchored" data-anchor-id="receive-feedback-4"><span class="header-section-number">17.22.4</span> Receive Feedback</h3>
+<blockquote class="blockquote">
+<p>The group becomes more organized, but I feel anxious during conflict.</p>
+</blockquote>
+</section>
+<section id="reflect-4" class="level3" data-number="17.22.5">
+<h3 data-number="17.22.5" class="anchored" data-anchor-id="reflect-4"><span class="header-section-number">17.22.5</span> Reflect</h3>
+<blockquote class="blockquote">
+<p>Leadership is partly real, but conflict capacity needs training.</p>
+</blockquote>
+</section>
+<section id="update-4" class="level3" data-number="17.22.6">
+<h3 data-number="17.22.6" class="anchored" data-anchor-id="update-4"><span class="header-section-number">17.22.6</span> Update</h3>
+<blockquote class="blockquote">
+<p>I am becoming someone who can lead through structure, but I need to build emotional and conflict capability.</p>
+</blockquote>
+</section>
+<section id="integrate-4" class="level3" data-number="17.22.7">
+<h3 data-number="17.22.7" class="anchored" data-anchor-id="integrate-4"><span class="header-section-number">17.22.7</span> Integrate</h3>
+<blockquote class="blockquote">
+<p>Practice decision-making, direct communication, and feedback reception in small leadership contexts.</p>
+</blockquote>
+</section>
+<section id="become-4" class="level3" data-number="17.22.8">
+<h3 data-number="17.22.8" class="anchored" data-anchor-id="become-4"><span class="header-section-number">17.22.8</span> Become</h3>
+<blockquote class="blockquote">
+<p>The identity expands from “not a leader” to “developing structured leadership.”</p>
+</blockquote>
+<p>Identity changes through evidence.</p>
+<hr>
+</section>
+</section>
+<section id="the-loop-must-be-written" class="level2" data-number="17.23">
+<h2 data-number="17.23" class="anchored" data-anchor-id="the-loop-must-be-written"><span class="header-section-number">17.23</span> The Loop Must Be Written</h2>
+<p>The self-update loop becomes stronger when written.</p>
+<p>Writing externalizes the loop.</p>
+<p>A simple self-update record can use these fields:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Observation</td>
+<td>What happened?</td>
+</tr>
+<tr class="even">
+<td>Model</td>
+<td>What might explain it?</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>What did I do or test?</td>
+</tr>
+<tr class="even">
+<td>Feedback</td>
+<td>What did reality return?</td>
+</tr>
+<tr class="odd">
+<td>Reflection</td>
+<td>What does this reveal?</td>
+</tr>
+<tr class="even">
+<td>Update</td>
+<td>What should change?</td>
+</tr>
+<tr class="odd">
+<td>Integration</td>
+<td>What other layer must adjust?</td>
+</tr>
+<tr class="even">
+<td>Next Action</td>
+<td>What will I do next?</td>
+</tr>
+</tbody>
+</table>
+<p>This record prevents the loop from remaining vague.</p>
+<p>It also creates memory.</p>
+<p>Over time, the self can review old loops and see:</p>
+<blockquote class="blockquote">
+<p>What patterns repeated?<br>
+What models were wrong?<br>
+What updates worked?<br>
+What corrections did not hold?<br>
+What identity evidence accumulated?<br>
+What life structure changed?</p>
+</blockquote>
+<p>Writing makes the self-update loop cumulative.</p>
+<p>Without records, the self may keep rediscovering the same lesson.</p>
+<p>With records, learning can compound.</p>
+<hr>
+</section>
+<section id="the-loop-must-be-scaled" class="level2" data-number="17.24">
+<h2 data-number="17.24" class="anchored" data-anchor-id="the-loop-must-be-scaled"><span class="header-section-number">17.24</span> The Loop Must Be Scaled</h2>
+<p>Not every situation requires a full self-update analysis.</p>
+<p>The loop can be scaled.</p>
+<section id="micro-loop" class="level3" data-number="17.24.1">
+<h3 data-number="17.24.1" class="anchored" data-anchor-id="micro-loop"><span class="header-section-number">17.24.1</span> Micro Loop</h3>
+<p>For daily events:</p>
+<blockquote class="blockquote">
+<p>Notice → adjust → continue</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I feel distracted. The task is vague. Define one next action and continue.</p>
+</blockquote>
+</section>
+<section id="standard-loop" class="level3" data-number="17.24.2">
+<h3 data-number="17.24.2" class="anchored" data-anchor-id="standard-loop"><span class="header-section-number">17.24.2</span> Standard Loop</h3>
+<p>For repeated patterns:</p>
+<blockquote class="blockquote">
+<p>Observe → model → act → feedback → reflect → update</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>I avoid writing repeatedly. Test a clearer writing method and review after one week.</p>
+</blockquote>
+</section>
+<section id="deep-loop" class="level3" data-number="17.24.3">
+<h3 data-number="17.24.3" class="anchored" data-anchor-id="deep-loop"><span class="header-section-number">17.24.3</span> Deep Loop</h3>
+<p>For major transitions:</p>
+<blockquote class="blockquote">
+<p>Observe → model → explore → gather feedback → reflect → update identity, goal, method, environment → integrate → review over months</p>
+</blockquote>
+<p>Example:</p>
+<blockquote class="blockquote">
+<p>Career dissatisfaction requires exploration, skill mapping, financial planning, identity update, and staged transition.</p>
+</blockquote>
+<p>The self should not overanalyze small issues.</p>
+<p>It should not underanalyze major patterns.</p>
+<p>Scale matters.</p>
+<p>The right loop size depends on the significance of the signal.</p>
+<hr>
+</section>
+</section>
+<section id="the-loop-must-be-periodic" class="level2" data-number="17.25">
+<h2 data-number="17.25" class="anchored" data-anchor-id="the-loop-must-be-periodic"><span class="header-section-number">17.25</span> The Loop Must Be Periodic</h2>
+<p>The self-update loop should operate at different rhythms.</p>
+<p>Daily:</p>
+<blockquote class="blockquote">
+<p>What happened today? What small adjustment is needed?</p>
+</blockquote>
+<p>Weekly:</p>
+<blockquote class="blockquote">
+<p>What repeated this week? What method or environment needs correction?</p>
+</blockquote>
+<p>Monthly:</p>
+<blockquote class="blockquote">
+<p>What direction is forming? What goal, capability, or reality condition needs update?</p>
+</blockquote>
+<p>Yearly:</p>
+<blockquote class="blockquote">
+<p>What kind of life is being built? What identity, value, direction, and structure must be revised?</p>
+</blockquote>
+<p>These rhythms connect the loop to time.</p>
+<p>Daily loops catch behavior.</p>
+<p>Weekly loops catch pattern.</p>
+<p>Monthly loops catch direction.</p>
+<p>Yearly loops catch architecture.</p>
+<p>A self that updates only during crisis will remain reactive.</p>
+<p>A self that updates periodically becomes adaptive.</p>
+<hr>
+</section>
+<section id="the-loop-must-include-the-body" class="level2" data-number="17.26">
+<h2 data-number="17.26" class="anchored" data-anchor-id="the-loop-must-include-the-body"><span class="header-section-number">17.26</span> The Loop Must Include the Body</h2>
+<p>The self-update loop must include the body.</p>
+<p>Many loops fail because the self treats itself as pure mind.</p>
+<p>It observes thought but not sleep.</p>
+<p>It models behavior but not energy.</p>
+<p>It acts without recovery.</p>
+<p>It reflects without noticing stress.</p>
+<p>It updates goals without respecting physical capacity.</p>
+<p>A body-aware loop asks:</p>
+<blockquote class="blockquote">
+<p>What was my bodily state?<br>
+What energy level shaped this event?<br>
+What did sleep, food, movement, pain, or stress contribute?<br>
+What does my body need for the next action?<br>
+What rhythm would make this update sustainable?</p>
+</blockquote>
+<p>For example:</p>
+<p>Observation:</p>
+<blockquote class="blockquote">
+<p>I became emotionally reactive in the afternoon.</p>
+</blockquote>
+<p>Body-aware model:</p>
+<blockquote class="blockquote">
+<p>Low sleep and skipped lunch lowered emotional tolerance.</p>
+</blockquote>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>Do not schedule difficult conversations when depleted. Stabilize food and rest before high-stakes interaction.</p>
+</blockquote>
+<p>This is not excuse-making.</p>
+<p>It is accurate modeling.</p>
+<p>The self is embodied.</p>
+<p>The update loop must be embodied too.</p>
+<hr>
+</section>
+<section id="the-loop-must-include-environment" class="level2" data-number="17.27">
+<h2 data-number="17.27" class="anchored" data-anchor-id="the-loop-must-include-environment"><span class="header-section-number">17.27</span> The Loop Must Include Environment</h2>
+<p>The self-update loop must also include environment.</p>
+<p>A person may repeatedly blame character when environment is producing the pattern.</p>
+<p>The loop asks:</p>
+<blockquote class="blockquote">
+<p>What did the environment make easy?<br>
+What did it make difficult?<br>
+What cues triggered the old behavior?<br>
+What friction blocked the new behavior?<br>
+What default should change?<br>
+What environment would support the next action?</p>
+</blockquote>
+<p>For example:</p>
+<p>Observation:</p>
+<blockquote class="blockquote">
+<p>I keep checking my phone during study.</p>
+</blockquote>
+<p>Weak model:</p>
+<blockquote class="blockquote">
+<p>I lack discipline.</p>
+</blockquote>
+<p>Environment-aware model:</p>
+<blockquote class="blockquote">
+<p>The phone is visible, notifications are active, and study tasks are unclear.</p>
+</blockquote>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>Remove phone, block notifications, define the study task before beginning.</p>
+</blockquote>
+<p>Environment changes make action easier.</p>
+<p>The self should not rely only on inner force when outer conditions can be designed.</p>
+<hr>
+</section>
+<section id="the-loop-must-include-relationships" class="level2" data-number="17.28">
+<h2 data-number="17.28" class="anchored" data-anchor-id="the-loop-must-include-relationships"><span class="header-section-number">17.28</span> The Loop Must Include Relationships</h2>
+<p>Relationships return feedback and reinforce identity.</p>
+<p>The self-update loop should ask:</p>
+<blockquote class="blockquote">
+<p>What relational pattern appeared?<br>
+What role did I occupy?<br>
+What did the other person return?<br>
+What boundary was present or missing?<br>
+What communication failed or worked?<br>
+What old identity was activated?<br>
+What relationship update is needed?</p>
+</blockquote>
+<p>For example:</p>
+<p>Observation:</p>
+<blockquote class="blockquote">
+<p>I agreed to help, then felt resentful.</p>
+</blockquote>
+<p>Relational model:</p>
+<blockquote class="blockquote">
+<p>I entered the old role of being useful before checking capacity.</p>
+</blockquote>
+<p>Action:</p>
+<blockquote class="blockquote">
+<p>Next time, pause before agreeing.</p>
+</blockquote>
+<p>Feedback:</p>
+<blockquote class="blockquote">
+<p>The other person may accept the pause, resist it, or reveal dependency on the old role.</p>
+</blockquote>
+<p>Update:</p>
+<blockquote class="blockquote">
+<p>Boundary practice must become part of this relationship.</p>
+</blockquote>
+<p>Relationships are not separate from becoming.</p>
+<p>They are fields where the self is tested and reinforced.</p>
+<hr>
+</section>
+<section id="the-loop-must-include-reality" class="level2" data-number="17.29">
+<h2 data-number="17.29" class="anchored" data-anchor-id="the-loop-must-include-reality"><span class="header-section-number">17.29</span> The Loop Must Include Reality</h2>
+<p>The self-update loop must include real-world constraints and opportunities.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>What reality condition matters here?<br>
+What resource is missing?<br>
+What constraint is fixed or changeable?<br>
+What opportunity is available?<br>
+What timeline matters?<br>
+What risk must be managed?<br>
+What external standard must be met?</p>
+</blockquote>
+<p>Without reality, the loop becomes psychological only.</p>
+<p>A person may update belief but ignore money.</p>
+<p>They may update identity but ignore credential requirements.</p>
+<p>They may update goals but ignore time.</p>
+<p>They may update methods but ignore institutional deadlines.</p>
+<p>Reality-aware updating asks:</p>
+<blockquote class="blockquote">
+<p>What must be true in the world for this update to work?</p>
+</blockquote>
+<p>This makes the loop practical.</p>
+<hr>
+</section>
+<section id="common-failure-observation-without-action" class="level2" data-number="17.30">
+<h2 data-number="17.30" class="anchored" data-anchor-id="common-failure-observation-without-action"><span class="header-section-number">17.30</span> Common Failure: Observation Without Action</h2>
+<p>Some people observe endlessly.</p>
+<p>They notice patterns, write reflections, name emotions, analyze identity, and understand their own behavior.</p>
+<p>But action does not change.</p>
+<p>This creates the illusion of progress.</p>
+<p>The self becomes more articulate but not more transformed.</p>
+<p>The loop has stopped at observation or modeling.</p>
+<p>The correction is:</p>
+<blockquote class="blockquote">
+<p>What action will test this understanding?</p>
+</blockquote>
+<p>If there is no next action, the loop is incomplete.</p>
+<p>The purpose of observation is not only to see.</p>
+<p>It is to support better movement.</p>
+<hr>
+</section>
+<section id="common-failure-action-without-reflection" class="level2" data-number="17.31">
+<h2 data-number="17.31" class="anchored" data-anchor-id="common-failure-action-without-reflection"><span class="header-section-number">17.31</span> Common Failure: Action Without Reflection</h2>
+<p>Other people act constantly but do not reflect.</p>
+<p>They try harder, move faster, change methods randomly, start new projects, and pursue new goals.</p>
+<p>But they do not learn deeply from results.</p>
+<p>They repeat avoidable mistakes.</p>
+<p>The loop has stopped at action.</p>
+<p>The correction is:</p>
+<blockquote class="blockquote">
+<p>What feedback did this action produce, and what does it reveal?</p>
+</blockquote>
+<p>Action without reflection becomes noise.</p>
+<p>The self may become busy but not wiser.</p>
+<hr>
+</section>
+<section id="common-failure-feedback-without-update" class="level2" data-number="17.32">
+<h2 data-number="17.32" class="anchored" data-anchor-id="common-failure-feedback-without-update"><span class="header-section-number">17.32</span> Common Failure: Feedback Without Update</h2>
+<p>Some people receive feedback and even understand it, but do not update.</p>
+<p>They say:</p>
+<blockquote class="blockquote">
+<p>I know this method does not work.<br>
+I know this relationship pattern is unhealthy.<br>
+I know this environment damages me.<br>
+I know I need to sleep.<br>
+I know I avoid unclear tasks.<br>
+I know I need to ask for help.</p>
+</blockquote>
+<p>But nothing changes.</p>
+<p>The loop stops before update.</p>
+<p>The correction is:</p>
+<blockquote class="blockquote">
+<p>What exactly will be different next time?</p>
+</blockquote>
+<p>Knowledge must become structural revision.</p>
+<p>Otherwise, the self remains trapped in known repetition.</p>
+<hr>
+</section>
+<section id="common-failure-update-without-integration" class="level2" data-number="17.33">
+<h2 data-number="17.33" class="anchored" data-anchor-id="common-failure-update-without-integration"><span class="header-section-number">17.33</span> Common Failure: Update Without Integration</h2>
+<p>Some people update one layer but fail to integrate the whole system.</p>
+<p>They decide:</p>
+<blockquote class="blockquote">
+<p>I will write every morning.</p>
+</blockquote>
+<p>But they do not change sleep schedule, environment, task preparation, or relationship boundaries.</p>
+<p>They decide:</p>
+<blockquote class="blockquote">
+<p>I will set boundaries.</p>
+</blockquote>
+<p>But they do not train guilt tolerance, direct language, or social repositioning.</p>
+<p>They decide:</p>
+<blockquote class="blockquote">
+<p>I will change career.</p>
+</blockquote>
+<p>But they do not build financial runway, capability, proof of work, or market strategy.</p>
+<p>The update fails because it is unsupported.</p>
+<p>The correction is:</p>
+<blockquote class="blockquote">
+<p>What other layers must change so this update can hold?</p>
+</blockquote>
+<p>Integration is what makes updates durable.</p>
+<hr>
+</section>
+<section id="common-failure-over-updating" class="level2" data-number="17.34">
+<h2 data-number="17.34" class="anchored" data-anchor-id="common-failure-over-updating"><span class="header-section-number">17.34</span> Common Failure: Over-Updating</h2>
+<p>Over-updating means changing too much based on too little evidence.</p>
+<p>One bad day becomes a new identity.</p>
+<p>One criticism becomes a complete direction change.</p>
+<p>One failure becomes abandonment.</p>
+<p>One exciting idea becomes a new life plan.</p>
+<p>One emotional state becomes a belief.</p>
+<p>This creates instability.</p>
+<p>The self-update loop must include evidence weighting.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>Is this repeated?<br>
+Is this strong enough?<br>
+Is this signal reliable?<br>
+Am I updating from evidence or emotion?<br>
+What smaller test should happen before major revision?</p>
+</blockquote>
+<p>A stable self updates carefully.</p>
+<p>It remains responsive without becoming reactive.</p>
+<hr>
+</section>
+<section id="common-failure-under-updating" class="level2" data-number="17.35">
+<h2 data-number="17.35" class="anchored" data-anchor-id="common-failure-under-updating"><span class="header-section-number">17.35</span> Common Failure: Under-Updating</h2>
+<p>Under-updating means refusing to revise even when evidence is clear.</p>
+<p>The self keeps the old goal, old identity, old belief, old method, or old environment despite repeated failure.</p>
+<p>It says:</p>
+<blockquote class="blockquote">
+<p>This does not mean anything.<br>
+I just need to try harder.<br>
+It will work eventually.<br>
+This is who I am.<br>
+I cannot change now.</p>
+</blockquote>
+<p>Sometimes persistence is good.</p>
+<p>But under-updating becomes rigidity when the evidence repeatedly shows misfit.</p>
+<p>The self asks:</p>
+<blockquote class="blockquote">
+<p>What evidence have I been ignoring?<br>
+What pattern has repeated too often to dismiss?<br>
+What old structure am I protecting?<br>
+What would I update if I were not afraid?</p>
+</blockquote>
+<p>A living self must be able to revise.</p>
+<hr>
+</section>
+<section id="the-self-update-loop-and-self-trust" class="level2" data-number="17.36">
+<h2 data-number="17.36" class="anchored" data-anchor-id="the-self-update-loop-and-self-trust"><span class="header-section-number">17.36</span> The Self-Update Loop and Self-Trust</h2>
+<p>The loop builds self-trust.</p>
+<p>Self-trust does not come from always succeeding.</p>
+<p>It comes from knowing that the self can learn and recover.</p>
+<p>A person trusts themselves when they know:</p>
+<blockquote class="blockquote">
+<p>I can observe what is happening.<br>
+I can face feedback.<br>
+I can reflect without collapsing.<br>
+I can update my method.<br>
+I can repair after mistakes.<br>
+I can return after interruption.<br>
+I can redesign my environment.<br>
+I can revise my goals when evidence requires it.<br>
+I can continue becoming.</p>
+</blockquote>
+<p>This is stronger than confidence based on perfect performance.</p>
+<p>Perfect performance is fragile.</p>
+<p>Update capacity is durable.</p>
+<p>A self that can update does not need life to go exactly as planned.</p>
+<p>It can learn from what happens.</p>
+<hr>
+</section>
+<section id="the-self-update-loop-and-responsibility" class="level2" data-number="17.37">
+<h2 data-number="17.37" class="anchored" data-anchor-id="the-self-update-loop-and-responsibility"><span class="header-section-number">17.37</span> The Self-Update Loop and Responsibility</h2>
+<p>The self-update loop also increases responsibility.</p>
+<p>Once the self sees a pattern, it cannot pretend ignorance forever.</p>
+<p>Once feedback has arrived, it must decide whether to use it.</p>
+<p>Once a method has failed repeatedly, continuing it becomes a choice.</p>
+<p>Once a boundary problem has been named, preserving it has consequences.</p>
+<p>Once a body limit has been observed, ignoring it is no longer innocent.</p>
+<p>This is not meant to create shame.</p>
+<p>It means that awareness creates responsibility.</p>
+<p>The loop asks:</p>
+<blockquote class="blockquote">
+<p>Now that I know this, what must I do differently?</p>
+</blockquote>
+<p>This question is demanding.</p>
+<p>But it is also empowering.</p>
+<p>It means the self is not merely a victim of repetition.</p>
+<p>It can participate in revision.</p>
+<hr>
+</section>
+<section id="the-self-update-loop-and-compassion" class="level2" data-number="17.38">
+<h2 data-number="17.38" class="anchored" data-anchor-id="the-self-update-loop-and-compassion"><span class="header-section-number">17.38</span> The Self-Update Loop and Compassion</h2>
+<p>The loop must be practiced with compassion.</p>
+<p>Otherwise, it becomes a weapon.</p>
+<p>A person may use the loop to constantly judge, optimize, and punish themselves.</p>
+<p>They may ask:</p>
+<blockquote class="blockquote">
+<p>Why did I fail again?<br>
+Why am I not updated yet?<br>
+Why is this pattern still here?<br>
+Why am I so slow?</p>
+</blockquote>
+<p>This damages the process.</p>
+<p>The self-update loop is not a courtroom.</p>
+<p>It is a learning system.</p>
+<p>Compassion says:</p>
+<blockquote class="blockquote">
+<p>Patterns take time to change.<br>
+Old structures have reasons.<br>
+The body has limits.<br>
+Emotion needs training.<br>
+Environment matters.<br>
+Small evidence counts.<br>
+Return is part of the process.</p>
+</blockquote>
+<p>Compassion does not remove responsibility.</p>
+<p>It makes responsibility sustainable.</p>
+<p>The loop should make the self more capable after review, not more broken.</p>
+<hr>
+</section>
+<section id="the-self-update-loop-as-a-return-mechanism" class="level2" data-number="17.39">
+<h2 data-number="17.39" class="anchored" data-anchor-id="the-self-update-loop-as-a-return-mechanism"><span class="header-section-number">17.39</span> The Self-Update Loop as a Return Mechanism</h2>
+<p>The loop is especially important when life becomes disrupted.</p>
+<p>The self will drift.</p>
+<p>It will lose rhythm.<br>
+It will become confused.<br>
+It will fail.<br>
+It will regress.<br>
+It will face loss.<br>
+It will enter transition.<br>
+It will encounter uncertainty.</p>
+<p>The loop gives the self a way back.</p>
+<p>When confused:</p>
+<blockquote class="blockquote">
+<p>Observe. What is actually happening?</p>
+</blockquote>
+<p>When overwhelmed:</p>
+<blockquote class="blockquote">
+<p>Model. Which layer is overloaded?</p>
+</blockquote>
+<p>When stuck:</p>
+<blockquote class="blockquote">
+<p>Act. What small experiment can create evidence?</p>
+</blockquote>
+<p>When hurt:</p>
+<blockquote class="blockquote">
+<p>Reflect. What signal is present beneath the pain?</p>
+</blockquote>
+<p>When failing:</p>
+<blockquote class="blockquote">
+<p>Update. What must be corrected?</p>
+</blockquote>
+<p>When fragmented:</p>
+<blockquote class="blockquote">
+<p>Integrate. What parts of the system must be aligned?</p>
+</blockquote>
+<p>When drifting:</p>
+<blockquote class="blockquote">
+<p>Return. What direction still matters?</p>
+</blockquote>
+<p>A self with a return mechanism is not invulnerable.</p>
+<p>It is recoverable.</p>
+<p>Recoverability is one of the highest forms of strength.</p>
+<hr>
+</section>
+<section id="the-self-update-loop-as-lifelong-practice" class="level2" data-number="17.40">
+<h2 data-number="17.40" class="anchored" data-anchor-id="the-self-update-loop-as-lifelong-practice"><span class="header-section-number">17.40</span> The Self-Update Loop as Lifelong Practice</h2>
+<p>The self-update loop should not be used only during crisis.</p>
+<p>It should become a normal rhythm of life.</p>
+<p>Daily, it helps the self make small corrections.</p>
+<p>Weekly, it reveals patterns.</p>
+<p>Monthly, it revises goals and methods.</p>
+<p>Yearly, it reviews life architecture.</p>
+<p>During transition, it gives orientation.</p>
+<p>During failure, it prevents collapse.</p>
+<p>During success, it preserves what works.</p>
+<p>During growth, it integrates new capability.</p>
+<p>During loss, it helps the self reorganize.</p>
+<p>During reinvention, it converts desire into structure.</p>
+<p>The loop becomes a lifelong practice because life keeps returning new evidence.</p>
+<p>The self remains alive by remaining updateable.</p>
+<hr>
+</section>
+<section id="the-minimal-self-update-practice" class="level2" data-number="17.41">
+<h2 data-number="17.41" class="anchored" data-anchor-id="the-minimal-self-update-practice"><span class="header-section-number">17.41</span> The Minimal Self-Update Practice</h2>
+<p>A minimal version of the loop can be practiced with seven questions:</p>
+<blockquote class="blockquote">
+<p>What happened?<br>
+What does it reveal?<br>
+What pattern does it belong to?<br>
+What should I test next?<br>
+What feedback came back?<br>
+What should I update?<br>
+What is the next action?</p>
+</blockquote>
+<p>This is enough to begin.</p>
+<p>A more complete version asks:</p>
+<blockquote class="blockquote">
+<p>What did I observe?<br>
+What model explains it?<br>
+What action tested the model?<br>
+What feedback did reality return?<br>
+What did reflection reveal?<br>
+What update is needed?<br>
+What other layer must be integrated?<br>
+What will I do next?</p>
+</blockquote>
+<p>The system can be simple.</p>
+<p>The power comes from repetition.</p>
+<p>A simple loop practiced honestly can transform a life more than an elaborate system used only occasionally.</p>
+<hr>
+</section>
+<section id="the-self-update-loop-and-becoming" class="level2" data-number="17.42">
+<h2 data-number="17.42" class="anchored" data-anchor-id="the-self-update-loop-and-becoming"><span class="header-section-number">17.42</span> The Self-Update Loop and Becoming</h2>
+<p>The self-update loop is the engine of becoming.</p>
+<p>It turns experience into evidence.</p>
+<p>It turns evidence into reflection.</p>
+<p>It turns reflection into update.</p>
+<p>It turns update into action.</p>
+<p>It turns action into new evidence.</p>
+<p>Through repetition, it turns life into transformation.</p>
+<p>The self becomes less accidental.</p>
+<p>It begins to participate in its own formation.</p>
+<p>It can say:</p>
+<blockquote class="blockquote">
+<p>I do not control everything.<br>
+But I can observe.<br>
+I can model.<br>
+I can act.<br>
+I can receive feedback.<br>
+I can reflect.<br>
+I can update.<br>
+I can integrate.<br>
+I can become.</p>
+</blockquote>
+<p>This is the practical heart of Self Architecture.</p>
+<p>The self is not a fixed object.</p>
+<p>It is a living system under revision.</p>
+<p>The self-update loop is how that revision happens.</p>
+<hr>
+</section>
+<section id="chapter-summary" class="level2" data-number="17.43">
+<h2 data-number="17.43" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">17.43</span> Chapter Summary</h2>
+<p>The self-update loop is the practical mechanism of adaptive becoming.</p>
+<p>It moves through eight stages:</p>
+<blockquote class="blockquote">
+<p>observe<br>
+model<br>
+act<br>
+receive feedback<br>
+reflect<br>
+update<br>
+integrate<br>
+become</p>
+</blockquote>
+<p>Observation notices experience before judgment.</p>
+<p>Modeling gives structure to experience through testable explanation.</p>
+<p>Action tests the model in reality.</p>
+<p>Feedback returns information.</p>
+<p>Reflection interprets the feedback.</p>
+<p>Update revises self-understanding, belief, identity, goal, method, capability, environment, body rhythm, or relationship.</p>
+<p>Integration connects the update to the whole self-system.</p>
+<p>Becoming is the accumulated result of repeated loops through time.</p>
+<p>The loop prevents blind action, passive reflection, identity collapse, rigid self-models, and fantasy transformation. It also prevents chaotic over-updating by requiring observation, evidence, and proportional revision.</p>
+<p>A self that practices the update loop becomes more accurate and more recoverable.</p>
+<p>It can learn from failure without being destroyed by it.</p>
+<p>It can learn from success without being blinded by it.</p>
+<p>It can revise goals without becoming rootless.</p>
+<p>It can redesign methods without losing standards.</p>
+<p>It can enter transition with orientation.</p>
+<p>It can continue becoming across time.</p>
+<p>The self-update loop is therefore not a technique added to the self from outside.</p>
+<p>It is the operating rhythm of a living self.</p>
+<p>A self observes.<br>
+A self acts.<br>
+A self receives reality.<br>
+A self reflects.<br>
+A self updates.<br>
+A self integrates.<br>
+A self becomes.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./p6.html" class="pagination-link" aria-label="Part VI — The Becoming System">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Part VI — The Becoming System</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./cp17.html" class="pagination-link" aria-label="Life Architecture Review">
+        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Life Architecture Review</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
